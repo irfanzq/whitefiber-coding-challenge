@@ -1,0 +1,6 @@
+[
+  {"name": "A", "duration": 2, "dependencies": []},
+  {"name": "B", "duration": 3, "dependencies": ["A"]},
+  {"name": "C", "duration": 4, "dependencies": ["A"]},
+  {"name": "D", "duration": 2, "dependencies": ["B", "C"]}
+]
